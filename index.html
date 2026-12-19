@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Jafar — Petroleum Engineering Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1118;
+      --card: #131d29;
+      --text: #eef3f8;
+      --muted: #9fb0c3;
+      --accent: #f59e0b;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    .lang-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 24px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      background: #1d2b3b;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    .role { color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+    .summary { color: var(--muted); font-size: 0.98rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+    ul { padding-inline-start: 18px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #0b1118;
+      border-color: transparent;
+    }
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .avatar { margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" id="brand">پۆرتفۆلیۆیا ئەندازیاریا پەترۆلێ</div>
+      <button class="lang-btn" id="langBtn" type="button">English</button>
+    </header>
+
+    <section class="hero">
+      <img src="profile.jpg" alt="Mohammed Jafar" class="avatar" />
+      <div>
+        <h1 id="name">محەمەد جەعفەر مەحموود (Mohammed Jafar)</h1>
+        <div class="role" id="role">دەرچوویێ کۆلیژا ئەندازیاریا پەترۆلێ</div>
+        <p class="summary" id="summary">
+          دەرچوویێ ئەندازیاریا پەترۆلێ (٢٠٢٥/٢٠٢٦)، ب باوەرنامەیێن Oil &amp; Gas Processing Fundamentals (٩٧٪)، H2S Safety و IWCF، دگەل شییانێن مودێلکرنا ٣D ب AutoCAD Plant 3D و توێژینەوەیێن چاککرنا کوالێتیا دیزلێ.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 id="certTitle">باوەرنامە و راهێنان</h2>
+        <ul id="certList">
+          <li>Oil &amp; Gas Processing Fundamentals (iCompetent — 97%)</li>
+          <li>H2S Safety Training Certification</li>
+          <li>IWCF Well Control &amp; Drilling Assessments</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 id="projTitle">پڕۆژە و ئامراز</h2>
+        <ul id="projList">
+          <li>AutoCAD Plant 3D (Horizontal Separator &amp; Piping)</li>
+          <li>Diesel Desulfurization Research (Ozone &amp; H₂SO₄)</li>
+          <li>Field Operations &amp; SIS / Flare Awareness</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 id="contactTitle">پەیوەندی</h2>
+      <div class="actions">
+        <a class="btn primary" href="tel:07511875246" id="callBtn">پەیوەندی: 07511875246</a>
+        <a class="btn" href="mailto:Mohammed.220414a@gmail.com">Mohammed.220414a@gmail.com</a>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const content = {
+      ku: {
+        dir: "rtl", lang: "ku", btn: "English",
+        brand: "پۆرتفۆلیۆیا ئەندازیاریا پەترۆلێ",
+        name: "محەمەد جەعفەر مەحموود (Mohammed Jafar)",
+        role: "دەرچوویێ کۆلیژا ئەندازیاریا پەترۆلێ",
+        summary: "دەرچوویێ ئەندازیاریا پەترۆلێ (٢٠٢٥/٢٠٢٦)، ب باوەرنامەیێن Oil & Gas Processing Fundamentals (٩٧٪)، H2S Safety و IWCF، دگەل شییانێن مودێلکرنا ٣D ب AutoCAD Plant 3D و توێژینەوەیێن چاککرنا کوالێتیا دیزلێ.",
+        certTitle: "باوەرنامە و راهێنان",
+        certs: [
+          "Oil & Gas Processing Fundamentals (iCompetent — 97%)",
+          "H2S Safety Training Certification",
+          "IWCF Well Control & Drilling Assessments"
+        ],
+        projTitle: "پڕۆژە و ئامراز",
+        projs: [
+          "AutoCAD Plant 3D (Horizontal Separator & Piping)",
+          "Diesel Desulfurization Research (Ozone & H₂SO₄)",
+          "Field Operations & SIS / Flare Awareness"
+        ],
+        contactTitle: "پەیوەندی",
+        callBtn: "پەیوەندی: 07511875246"
+      },
+      en: {
+        dir: "ltr", lang: "en", btn: "بادینی",
+        brand: "Petroleum Engineering Portfolio",
+        name: "Mohammed Jafar Mahmood",
+        role: "Petroleum Engineering Graduate (2025/2026)",
+        summary: "Petroleum Engineering graduate with certified training in Oil & Gas Processing Fundamentals (97%), H2S Safety, and IWCF, plus AutoCAD Plant 3D modeling and diesel desulfurization research.",
+        certTitle: "Certifications & Training",
+        certs: [
+          "Oil & Gas Processing Fundamentals (iCompetent — 97%)",
+          "H2S Safety Training Certification",
+          "IWCF Well Control & Drilling Assessments"
+        ],
+        projTitle: "Projects & Tools",
+        projs: [
+          "AutoCAD Plant 3D (Horizontal Separator & Piping)",
+          "Diesel Desulfurization Research (Ozone & H₂SO₄)",
+          "Field Operations & SIS / Flare Awareness"
+        ],
+        contactTitle: "Contact",
+        callBtn: "Call: 07511875246"
+      }
+    };
+
+    let current = "ku";
+    const langBtn = document.getElementById("langBtn");
+
+    function renderList(elId, items) {
+      const el = document.getElementById(elId);
+      el.innerHTML = items.map((item) => `<li>${item}</li>`).join("");
+    }
+
+    langBtn.addEventListener("click", () => {
+      current = current === "ku" ? "en" : "ku";
+      const d = content[current];
+      document.documentElement.lang = d.lang;
+      document.documentElement.dir = d.dir;
+      langBtn.textContent = d.btn;
+      document.getElementById("brand").textContent = d.brand;
+      document.getElementById("name").textContent = d.name;
+      document.getElementById("role").textContent = d.role;
+      document.getElementById("summary").textContent = d.summary;
+      document.getElementById("certTitle").textContent = d.certTitle;
+      document.getElementById("projTitle").textContent = d.projTitle;
+      document.getElementById("contactTitle").textContent = d.contactTitle;
+      document.getElementById("callBtn").textContent = d.callBtn;
+      renderList("certList", d.certs);
+      renderList("projList", d.projs);
+    });
+  </script>
+</body>
+</html>
