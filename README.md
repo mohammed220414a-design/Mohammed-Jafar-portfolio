@@ -28,4 +28,4 @@ Petroleum Engineering graduate from the University of Zakho (College of Engineer
 ## Contact & Documentation
 - **Location:** Mersida, Shekhan, Iraq
 - **Email:** Mohammed.220414a@gmail.com | **Phone:** 07511875246
-- **CV:** `Mohammed_Jafar_CV.pdf` (link to file in repository)
+- **CV:** `Mohammed_Jafar_CV.pdf` (- **CV:** [Download CV (PDF)](https://github.com/mohammed220414a/Mohammed-Jafar-portfolio/blob/main/Mohammed_Jafar_CV.pdf))
